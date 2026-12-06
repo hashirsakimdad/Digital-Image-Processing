@@ -10,6 +10,8 @@ Lab code for the Digital Image Processing course (Fall 2026, PAF-IAST), by Hashi
 | Lab 4 | Two-image operations, blending, bitwise masks, change detection | `Lab Tasks/Lab task 4/labtask4.ipynb` |
 | Lab 5 | Intensity transformations for retinal image enhancement | `Lab Tasks/Lab task 5/labtask5.ipynb` |
 | Lab 6 | Bit plane slicing, histograms, contrast stretching, histogram equalization | `Lab Tasks/Lab task 6/labtask6.ipynb` |
+| Lab 7 | Noise identification and restoration with mean, median and Gaussian filters | `Lab Tasks/Lab task 7/labtask7.ipynb` |
+| Lab 8 | Edge detection (Sobel, Laplacian, Canny) on recyclable waste images | `Lab Tasks/Lab task 8/labtask8.ipynb` |
 
 `generate_lab_outputs.py` regenerates the Lab 1 to 4 output images from a local input image.
 
@@ -19,4 +21,4 @@ No images or datasets are included in this repository. The notebooks and script 
 
 ## Requirements
 
-Python 3 with `opencv-python`, `numpy`, `matplotlib` and `pillow`.
+Python 3 with `opencv-python`, `numpy`, `matplotlib` and `pillow`. Lab 7 also uses `scikit-image` for the PSNR check.
